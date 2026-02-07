@@ -25,3 +25,29 @@ GET /room HTTP/1.1 GET /blog?id=1 HTTP/1.1 POST /login HTTP/1.1 PUT /user/2 HTTP
 
 ## Key Takeaway
 Understanding HTTP is essential for web security, API testing, and authentication attacks.
+
+## Key Takeaway
+Strong understanding of HTTP is essential for:
+- Web application security
+- API testing
+- Bug bounty hunting
+- CTF challenges and real-world attacks
+
+## Why HTTP Matters in Cybersecurity
+Understanding HTTP helps attackers and defenders analyze:
+- Authentication mechanisms
+- Session handling (cookies, tokens)
+- Parameter tampering
+- API abuse and misconfigurations
+
+## Sample HTTP Request & Response
+
+### Request
+GET /login HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0
+
+### Response
+HTTP/1.1 200 OK
+Content-Type: text/html
+Set-Cookie: sessionid=abc123
