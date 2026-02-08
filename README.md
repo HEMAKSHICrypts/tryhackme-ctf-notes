@@ -51,3 +51,12 @@ User-Agent: Mozilla/5.0
 HTTP/1.1 200 OK
 Content-Type: text/html
 Set-Cookie: sessionid=abc123
+
+## ⚠️ HTTP from an Attacker’s Perspective
+
+Attackers abuse HTTP to:
+- Steal session cookies (Session Hijacking)
+- Perform parameter tampering
+- Bypass authentication
+- Abuse insecure APIs
+- Exploit misconfigured headers
