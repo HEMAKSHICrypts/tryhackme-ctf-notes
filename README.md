@@ -60,3 +60,13 @@ Attackers abuse HTTP to:
 - Bypass authentication
 - Abuse insecure APIs
 - Exploit misconfigured headers
+
+## HTTP Attacks Mapped to Concepts
+
+| HTTP Concept | Real-world Attack |
+|-------------|------------------|
+| Cookies | Session Hijacking |
+| Headers | Header Injection |
+| GET parameters | Parameter Tampering |
+| POST requests | CSRF |
+| Status Codes | Logic Flaws |
