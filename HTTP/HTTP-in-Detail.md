@@ -28,4 +28,4 @@ While analyzing HTTP traffic using browser DevTools:
 ### Why This Matters in Security:
 - Session IDs can be targeted in session hijacking
 - URL parameters can be manipulated (Parameter Tampering)
-- Missing security headers can indicate weak configuration
+- Missing security headers can indicate weak configuration 
