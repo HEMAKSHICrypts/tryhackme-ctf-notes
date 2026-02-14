@@ -29,3 +29,13 @@ While analyzing HTTP traffic using browser DevTools:
 - Session IDs can be targeted in session hijacking
 - URL parameters can be manipulated (Parameter Tampering)
 - Missing security headers can indicate weak configuration 
+
+OSI Model
+
+1.Application Layer
+2.Presentation Layer
+3.Session Layer
+4.Transport Layer 
+5.Network Layer
+6.Datalink Layer
+7.Physical Layer
