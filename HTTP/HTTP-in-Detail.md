@@ -39,3 +39,5 @@ OSI Model
 5.Network Layer
 6.Datalink Layer
 7.Physical Layer
+
+This is the process how the data is trnsfered from one device to other
