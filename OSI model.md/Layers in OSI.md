@@ -1,0 +1,13 @@
+OSI Model
+
+1.Application Layer
+2.Presentation Layer
+3.Session Layer
+4.Transport Layer 
+5.Network Layer
+6.Datalink Layer
+7.Physical Layer
+
+This is the process how the data is trnsfered from one device to other
+
+Note1:TryHackMe provides it's own site where we can execute there itself and get the the answer there it self
