@@ -9,5 +9,6 @@ OSI Model
 7.Physical Layer
 
 This is the process how the data is trnsfered from one device to other
+This OSI Model plays a major role
 
 Note1:TryHackMe provides it's own site where we can execute there itself and get the the answer there it self
