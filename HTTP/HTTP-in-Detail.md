@@ -42,5 +42,6 @@ OSI Model
 
 This is the process how the data is trnsfered from one device to other
 Data is traveled through OSI layers
+Networking also plays a major role in Security aspects
 
 Note1:TryHackMe provides it's own site where we can execute there itself and get the the answer there it self
