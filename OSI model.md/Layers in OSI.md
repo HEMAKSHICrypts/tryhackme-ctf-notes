@@ -1,5 +1,5 @@
 OSI Model
-
+There are 7 Layers
 1.Application Layer
 2.Presentation Layer
 3.Session Layer
