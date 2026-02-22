@@ -1,6 +1,12 @@
 OSI Model
+It is developed by the International Organization for Standardization
+
 There are 7 Layers
 1.Application Layer
+>Closer to the user
+>Connects Network to the Applications
+>Ex:Browser,Email apps
+>Protocols:HTTP,FTP,SMTP
 2.Presentation Layer
 3.Session Layer
 4.Transport Layer 
