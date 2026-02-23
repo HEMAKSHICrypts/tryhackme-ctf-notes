@@ -30,3 +30,11 @@ While analyzing HTTP traffic using browser DevTools:
 - URL parameters can be manipulated (Parameter Tampering)
 - Missing security headers can indicate weak configuration 
 
+### API APPLICATION PROGRAMMIMING INTERFACE
+- An API is bridge that allows two software applications to talk to eaach other 
+- This APIs can be attacked
+- They connect frontend and backend 
+- They enable cloud communication
+- They reuse service
+- Apps dont't need to build everything from scratch
+
