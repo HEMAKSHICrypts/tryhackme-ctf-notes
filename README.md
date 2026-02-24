@@ -70,3 +70,5 @@ Attackers abuse HTTP to:
 | GET parameters | Parameter Tampering |
 | POST requests | CSRF |
 | Status Codes | Logic Flaws |
+
+## Cloud Computing
