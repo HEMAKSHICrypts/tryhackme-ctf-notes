@@ -73,3 +73,5 @@ Attackers abuse HTTP to:
 
 ## Cloud Computing
 Cloud computing is defined as the on-demand availability of computing resources(such as storage and infrastructure),as services over the internet
+# 4 Types of cloud computing
+Public,Private,hybrid and Multicloud 
