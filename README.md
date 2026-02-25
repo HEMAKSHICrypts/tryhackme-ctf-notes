@@ -72,4 +72,4 @@ Attackers abuse HTTP to:
 | Status Codes | Logic Flaws |
 
 ## Cloud Computing
-
+Cloud computing is defined as the on-demand availability of computing resources(such as storage and infrastructure),as services over the internet
