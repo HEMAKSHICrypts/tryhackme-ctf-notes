@@ -3,6 +3,6 @@ Cloud Computing means using computing services (like storage, servers, databases
 Instead of buying and maintaining physical hardware, you rent resources online and use them whenever you need.
 
 #Clous Servive models
-1.IaaS
-2.PaaS
-3.SaaS
+1.IaaS-Infrastructure as a Service
+2.PaaS-Platform as a Service
+3.SaaS-Software as a Service
