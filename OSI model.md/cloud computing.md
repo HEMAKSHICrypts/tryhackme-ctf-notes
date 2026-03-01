@@ -6,3 +6,4 @@ Instead of buying and maintaining physical hardware, you rent resources online a
 1.IaaS-Infrastructure as a Service
 2.PaaS-Platform as a Service
 3.SaaS-Software as a Service
+Insted of buying and maintaining physical data centers,users acces technology services on an as-needed basis from providers like Amazon Wed Services(AWS),Microsoft Azure,and google Cloud
