@@ -21,3 +21,6 @@ Note1:TryHackMe provides it's own site where we can execute there itself and get
 
 The Next Major topic with regard to cybersecurity is Networking 
 Nmapping also plays a major role in Cybersecurity
+Key Aspects
+Troubleshooting:Essential for diagnosing issuses,such as checking cables(layer1) or routing(layer3)
+ 
