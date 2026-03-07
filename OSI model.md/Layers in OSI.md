@@ -23,4 +23,5 @@ The Next Major topic with regard to cybersecurity is Networking
 Nmapping also plays a major role in Cybersecurity
 Key Aspects
 Troubleshooting:Essential for diagnosing issuses,such as checking cables(layer1) or routing(layer3)
+ModularbDesign:Enable updated to one layer without affecting others
  
